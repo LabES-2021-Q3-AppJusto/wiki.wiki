@@ -5,8 +5,8 @@
 4. [Guilherme Bailoni](../wiki/Guilherme-Bailoni)
 5. [Lucas Yudi](../wiki/Lucas-Yudi)
 6. [Lucca Kisanucki](../wiki/Lucca-Kisanucki)
-7. [Melissa Soledade](../wiki/Melissa-Soledade)
-8. [Marcelo Cecilio](../wiki/Marcelo-Cecilio)
+7. [Marcelo Cecilio](../wiki/Marcelo-Cecilio)
+8. [Melissa Soledade](../wiki/Melissa-Soledade)
 
 
 # Horários
