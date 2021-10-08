@@ -1,7 +1,7 @@
 # Membros
 1. [Fernando Ishikawa](../wiki/Fernando-Ishikawa)
-2. [Gabriel Santos](../wiki/Gabriel-Santos)
-3. [Gabriel Moreira](../wiki/Gabriel-Moreira)
+2. [Gabriel Moreira](../wiki/Gabriel-Moreira)
+3. [Gabriel Santos](../wiki/Gabriel-Santos)
 4. [Guilherme Bailoni](../wiki/Guilherme-Bailoni)
 5. [Lucas Yudi](../wiki/Lucas-Yudi)
 6. [Lucca Kisanucki](../wiki/Lucca-Kisanucki)
