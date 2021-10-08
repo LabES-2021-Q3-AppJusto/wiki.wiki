@@ -11,4 +11,10 @@
 
 # Horários
 * Equipe
+Segunda-feira | Quarta-feira | Quinta-feira
+:------------:|:------------:|:-----------:
+  20h ~ 21h   | 19:30h ~ 21h |  20h ~ 21h
+  22h ~ 23h   |              |
+
+
 * Individuais
