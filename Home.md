@@ -18,3 +18,5 @@ Segunda-feira | Quarta-feira | Quinta-feira
 
 
 * Individuais
+
+**Melissa Soledade:** Quarta-feira - 21h ~ 23h e Quinta-feira - 19h ~ 21h
