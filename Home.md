@@ -19,11 +19,11 @@ Segunda-feira | Quarta-feira | Quinta-feira
 
 * Individuais
 
-- Fernando Ishikawa:
-- Gabriel Moreira:
-- Gabriel Santos:
-- Guilherme Bailoni:
-- Lucas Yudi:
-- Lucca Kisanucki:
-- Marcelo Cecilio:
-- Melissa Soledade: Quarta-feira - 21h ~ 23h e Quinta-feira - 19h ~ 21h
+1. Fernando Ishikawa:
+2. Gabriel Moreira:
+3. Gabriel Santos:
+4. Guilherme Bailoni:
+5. Lucas Yudi:
+6. Lucca Kisanucki:
+7. Marcelo Cecilio:
+8. Melissa Soledade: Quarta-feira - 21h ~ 23h e Quinta-feira - 19h ~ 21h
