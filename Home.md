@@ -17,6 +17,7 @@ Segunda-feira | Quarta-feira | Quinta-feira
   19h ~ 21h   |   19h ~ 21h  |  21h ~ 23h
 
 
+
 * Individuais
 
 1. Fernando Ishikawa:
