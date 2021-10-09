@@ -1,0 +1,1 @@
+Conversa com o cliente. Instalação dos ambientes admin/website/app. Definição dos horários com o grupo.
