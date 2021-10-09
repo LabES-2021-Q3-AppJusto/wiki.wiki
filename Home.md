@@ -23,7 +23,7 @@ Segunda-feira | Quarta-feira | Quinta-feira
 1. Fernando Ishikawa:
 2. Gabriel Moreira:
 3. Gabriel Santos:
-4. Guilherme Bailoni:
+4. Guilherme Bailoni: Segunda-feira - 22h ~ 23h, Quinta-feira - 20h ~ 23h
 5. Lucas Yudi: Sábado - 12h ~ 13h, Domingo - 10h ~ 12h, Quinta - 20h ~ 21h
 6. Lucca Kisanucki:
 7. Marcelo Cecilio:
