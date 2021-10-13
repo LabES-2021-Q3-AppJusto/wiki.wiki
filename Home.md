@@ -20,7 +20,7 @@ Segunda-feira | Quarta-feira | Quinta-feira
 
 * Individuais
 
-1. Fernando Ishikawa:
+1. Fernando Ishikawa: Quinta-feira - 19h ~ 21h
 2. Gabriel Moreira:
 3. Gabriel Santos:
 4. Guilherme Bailoni: Segunda-feira - 22h ~ 23h, Quinta-feira - 20h ~ 23h
