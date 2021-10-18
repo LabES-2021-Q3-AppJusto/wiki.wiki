@@ -1,4 +1,4 @@
-# Ciclo 1
+## Ciclo 1
 
 * Configurações do ambiente (admin, app, etc.)
 * Conversa com o cliente para entendimento do ambiente e das issues
