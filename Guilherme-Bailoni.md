@@ -6,4 +6,4 @@
 
 * Definição dos horários com o grupo.
 
-* Mob programming para resolução da issue #124 do repositório app.
+* Mob programming para resolução da issue #121 do repositório app.
