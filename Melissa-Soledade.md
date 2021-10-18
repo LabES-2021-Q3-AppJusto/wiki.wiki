@@ -7,4 +7,4 @@
 
 ## Ciclo 2
 
-* Início issue #127 (app)
+* Divisão de issues em 18/10: início issue #127 (app) 
