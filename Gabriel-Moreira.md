@@ -1,1 +1,2 @@
-Conversa com cliente. Instalação e configuração dos ambientes admin/website/APP. Definição dos horários com o grupo.
+1. Conversa com cliente. Instalação e configuração dos ambientes admin/website/APP. Definição dos horários com o grupo.
+2. Resolução da Issue #121 em Grupo onde foram incluídas animações com Lottie. Foi feito em grupo com o objetivo de todos começarem a se habituar com o ambiente de desenvolvimento e a linguagem de programação
