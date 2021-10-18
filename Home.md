@@ -25,6 +25,6 @@ Segunda-feira | Quarta-feira | Quinta-feira
 3. Gabriel Santos:
 4. Guilherme Bailoni: Segunda-feira - 22h ~ 23h, Quinta-feira - 20h ~ 23h
 5. Lucas Yudi: Sábado - 12h ~ 13h e Quinta - 20h ~ 21h
-6. Lucca Kisanucki:
+6. Lucca Kisanucki: Terça-feira - 17h ~ 18h e Sexta-feira- 17h ~ 18h
 7. Marcelo Cecilio:
 8. Melissa Soledade: Quarta-feira - 21h ~ 23h e Quinta-feira - 19h ~ 21h
