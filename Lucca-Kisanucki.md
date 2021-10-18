@@ -1,5 +1,5 @@
-Instalação e Configuração dos ambientes Web, App e Admin;
+# Ciclo 1
 
-Definição dos horários de atuação;
-
-Conversa com o Cliente.
+* Instalação dos ambientes Web, App e Admin;
+* Definição dos horários de atuação;
+* Conversa com o Cliente.
