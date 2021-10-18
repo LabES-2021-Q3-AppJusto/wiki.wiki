@@ -3,4 +3,4 @@
 * Configurações do ambiente (admin, app, etc.)
 * Conversa com o cliente para entendimento do ambiente e das issues
 * Separação das issues que desenvolveremos no próximo ciclo
-* Mob programming para a issue #124
+* Mob programming para a issue #121
