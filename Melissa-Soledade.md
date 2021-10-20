@@ -7,4 +7,5 @@
 
 ## Ciclo 2
 
-* Divisão de issues em 18/10: grupo 2 (Melissa, Gabriel Santos e Lucca) ficam com a issue [#127](https://github.com/appjusto/app/issues/127) do app 
+* Divisão de issues em 18/10: dividimos 3 issues em 3 grupos
+* Grupo 2 (Melissa, Gabriel Santos e Lucca) ficam com a issue [#127](https://github.com/appjusto/app/issues/127) do app 
