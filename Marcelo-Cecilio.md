@@ -1,6 +1,13 @@
+## Ciclo 1
 * Conversa com o cliente. 
 * Criação da organização no Github. 
 * Forks projeto em nossa organização. 
 * Instalação e configuração dos ambientes admin/website/app. 
 * Definição dos horários com o grupo.
-* Mob programming para resolução da issue #121 do repositório app.
+* Mob programming para resolução da issue [#121](https://github.com/appjusto/app/issues/121) do repositório app.
+
+## Ciclo 2
+* Divisão de issues para desenvolvimento.
+* Grupo 3 (Marcelo, Gabriel Moreira e Guilherme) ficam com a issue [#94](https://github.com/appjusto/app/issues/94)
+* Vimos um problema em que a página para colocar endereços possuía o mesmo Título (Indicar restaurante), mesmo que em lugares diferentes.
+* Arrumamos o erro do titulo
