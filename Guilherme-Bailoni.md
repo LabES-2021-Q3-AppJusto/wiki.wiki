@@ -6,8 +6,8 @@
 
 * Definição dos horários com o grupo.
 
-* Mob programming para resolução da issue #121 do repositório app.
+* Mob programming para resolução da issue #121 https://github.com/appjusto/app/issues/121 do repositório app.
 
 **Segundo Ciclo**
 
-* Mob programming para resolução da issue #94 do repositório app, com o Marcelo e o Gabriel Moreira. Resolvemos um bug de título errado para a tela de seleção de endereço.
+* Mob programming para resolução da issue #94 https://github.com/appjusto/app/issues/94 do repositório app, com o Marcelo e o Gabriel Moreira. Resolvemos um bug de título errado para a tela de seleção de endereço.
