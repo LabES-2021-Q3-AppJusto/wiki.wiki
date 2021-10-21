@@ -1,4 +1,9 @@
-1. Conversa com cliente;
-2. Instalação e configuração dos ambientes admin/website/APP;
-3. Definição dos horários com o grupo;
-4. Resolução da Issue #121 em Grupo onde foram incluídas animações com Lottie com o objetivo de todos do grupo começarem a se habituar com o ambiente de desenvolvimento e a linguagem de programação.
+### Primeiro Ciclo
+*  Conversa com cliente;
+* Instalação e configuração dos ambientes admin/website/APP;
+* Definição dos horários com o grupo;
+* Resolução da Issue #121 em Grupo onde foram incluídas animações com Lottie com o objetivo de todos do grupo começarem a se habituar com o ambiente de desenvolvimento e a linguagem de programação.
+
+### Segundo Ciclo
+* Divisão da equipe em grupos, sendo o Grupo 03(Gabriel Moreira, Guilherme e Marcelo) responsável pela resolução da Issue #94 https://github.com/appjusto/app/issues/94;
+* Foi observado e sanado um problema de título na página onde eram inseridos os endereços
