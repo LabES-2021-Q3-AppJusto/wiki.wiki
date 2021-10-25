@@ -9,3 +9,4 @@
 
 * Divisão de issues em 18/10: dividimos 3 issues ([#79](https://github.com/appjusto/app/issues/79), [#94](https://github.com/appjusto/app/issues/94), [#127](https://github.com/appjusto/app/issues/127)) em 3 grupos
 * Grupo 2 (Melissa, Gabriel Santos e Lucca) ficam com a issue [#127](https://github.com/appjusto/app/issues/127) do app 
+* Verificamos o código da nossa issue e ao testarmos algumas coisas para visualizar o app no Expo, ele apresenta um bug (tanto no Expo, quanto em uma conta normal, baixando o app). Quando clicamos em um prato, o app é reiniciado. Retornamos com o cliente para verificarmos esse bug e também tirar dúvidas sobre nossa issue do filtro por classificações especiais (prato vegetariano, sem açúcar, etc).
