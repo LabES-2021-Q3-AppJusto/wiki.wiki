@@ -11,3 +11,4 @@
 * Grupo 3 (Marcelo, Gabriel Moreira e Guilherme) ficam com a issue [#94](https://github.com/appjusto/app/issues/94)
 * Vimos um problema em que a página para colocar endereços possuía o mesmo Título (Indicar restaurante), mesmo que em lugares diferentes.
 * Arrumamos o erro do titulo
+* Resolvemos a issue [#94](https://github.com/appjusto/app/issues/94)
