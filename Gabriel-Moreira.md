@@ -6,5 +6,5 @@
 
 ### Segundo Ciclo
 * Divisão da equipe em grupos, sendo o Grupo 03(Gabriel Moreira, Guilherme e Marcelo) responsável pela resolução da Issue #94 https://github.com/appjusto/app/issues/94;
-* Foi observado e sanado um problema de título na página onde eram inseridos os endereços
+* Foi observado e sanado um problema de título na página onde eram inseridos os endereços;
 * Resolvemos a issue #94 https://github.com/appjusto/app/issues/94;
