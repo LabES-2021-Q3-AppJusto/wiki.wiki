@@ -13,3 +13,5 @@
 * Mob programming para resolução da issue #94 https://github.com/appjusto/app/issues/94 do repositório app, com o Marcelo e o Gabriel Moreira. Resolvemos um bug de título errado para a tela de seleção de endereço.
 
 * Mob programming da resolução da issue https://github.com/appjusto/app/issues/94, implementada lógica para completar endereço e continuar no campo, quando selecionar um endereço sem número.
+
+* Mob programming com Marcelo e Gabriel Moreira: Implementamos preenchimento do endereço utilizando CEP.
