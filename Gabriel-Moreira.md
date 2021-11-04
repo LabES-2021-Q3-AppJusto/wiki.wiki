@@ -8,4 +8,5 @@
 * Divisão da equipe em grupos, sendo o Grupo 03(Gabriel Moreira, Guilherme e Marcelo) responsável pela resolução da Issue #94 https://github.com/appjusto/app/issues/94;
 * Foi observado e sanado um problema de título na página onde eram inseridos os endereços;
 * Resolvemos a issue #94 https://github.com/appjusto/app/issues/94;
-* Implementamos preenchimento do endereço utilizando CEP.
+* Implementamos preenchimento do endereço utilizando CEP;
+* Feita a retrospectiva com o grupo https://metroretro.io/board/LBCEOR4RFDNI#;
