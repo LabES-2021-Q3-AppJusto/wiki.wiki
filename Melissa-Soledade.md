@@ -14,3 +14,4 @@
 * Conversa com o cliente em 27/10, entendemos que a issue seria para arrumar um bug que acontece nos filtros de produtos e de restaurantes. O filtro não funciona para os produtos. Para os restaurantes, o filtro não é levado para o campo de produtos, a informação se perde quando alguém tenta fazer um pedido no restaurante e filtrar uma classificação especial (comida vegana, sem açúcar, etc.). Entendemos também que essa issue utiliza parte de um backend privado e que não seria a melhor opção no momento, já que estamos trabalhando com a parte open source.
 * Decidimos retomar a issue [#121](https://github.com/appjusto/app/issues/121) para continuar as animações Lottie. A issue [#127](https://github.com/appjusto/app/issues/127) será feita depois (voltou para "TO DO")
 * Acrescentamos dois ícones Lottie em pair programming. Verificaremos com o cliente sobre os outros dois.
+* Retrospectiva: [Link da retro](https://metroretro.io/board/LBCEOR4RFDNI)
