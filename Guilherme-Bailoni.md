@@ -15,3 +15,5 @@
 * Mob programming da resolução da issue https://github.com/appjusto/app/issues/94, implementada lógica para completar endereço e continuar no campo, quando selecionar um endereço sem número.
 
 * Mob programming com Marcelo e Gabriel Moreira: Implementamos preenchimento do endereço utilizando CEP.
+
+* Retrospectiva com o grupo https://metroretro.io/board/LBCEOR4RFDNI.
