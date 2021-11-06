@@ -15,3 +15,4 @@
 * Decidimos retomar a issue [#121](https://github.com/appjusto/app/issues/121) para continuar as animações Lottie. A issue [#127](https://github.com/appjusto/app/issues/127) será feita depois (voltou para "TO DO")
 * Acrescentamos dois ícones Lottie em pair programming. Verificaremos com o cliente sobre os outros dois.
 * Retrospectiva: [Link da retro](https://metroretro.io/board/LBCEOR4RFDNI)
+* Adicionamos 5 imagens e deixamos a tarefa em review, pois estamos aguardando resposta do cliente sobre alguns detalhes. Escolheremos novas tarefas para a próxima sprint.
