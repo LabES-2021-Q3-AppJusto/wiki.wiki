@@ -5,7 +5,8 @@
 
 # Ciclo 2
 - Divisão dos pares e trios para tratar as issues
-- Melhora na resolucao da issue [#121](https://github.com/appjusto/app/issues/121)
-- Comeco de trabalho na issue [#79](https://github.com/appjusto/app/issues/79)
+- Melhora na resolução da issue [#121](https://github.com/appjusto/app/issues/121)
+- Começo de trabalho na issue [#79](https://github.com/appjusto/app/issues/79)
+- Programação em par com o Fernando Kenji
 - A issue não esta bem descritiva, foi nos passado que seria necessário apresentar a bandeira do cartão conforme o usuário digita o numero, e apresentar uma mensagem para cartões não aceitos
-- Criação de um Contex para lidar com o problema
+- Finalizada a issue [#79](https://github.com/appjusto/app/issues/79) e feito o PR
