@@ -12,3 +12,5 @@
 * Vimos um problema em que a página para colocar endereços possuía o mesmo Título (Indicar restaurante), mesmo que em lugares diferentes.
 * Arrumamos o erro do titulo
 * Resolvemos a issue [#94](https://github.com/appjusto/app/issues/94)
+* Implementamos preenchimento do endereço utilizando CEP.
+* Retrospectiva com o grupo https://metroretro.io/board/LBCEOR4RFDNI.
