@@ -1,6 +1,10 @@
+# Ciclo 1
+
 1) Conversa com o cliente. Criação da organização no Github. Forks projeto em nossa organização. Instalação e configuração dos ambientes admin/website/app. Definição dos horários com o grupo.
 
 2) Realização do início da Issue #121 em Grupo onde foram incluídas animações com Lottie. Foi feito em grupo com o objetivo de todos começarem a se habituar com o ambiente de desenvolvimento e a linguagem de programação
+
+# Ciclo 2
 
 3) Nos dividimos em 3 equipes e cada uma escolheu uma issue para desenvolver. Fiquei no time com a Melissa e o Lucca e pegamos a issue #127 de filtros de classificações adicionais de pratos. Nos reunimos 2x por semana e no início tivemos dificuldade para entender e acessar o appjusto no modo de desenvolvedor. Por ser windows a compatibilidade  na minha máquina não estava legal e tentei o WSL que ajudou em partes mas não dava pra usar o ADB para conectar no celular, então instalei todo ambiente no linux em dual boot. 
 Após o ambiente ser normalizado nas outras reuniões começamos a investigar o filtro e entender se a issue era pra criar o filtro ou ajustar ele, identificamos que o filtro existia, porém não funcionava. Ao ficarmos em dúvida em como o filtro funcionava no react, pedimos uma reunião com o Pedro e foi nos informado que essa issue era mais complicada do que aparentava e devia ser resolvida em partes no backend, o que estava fora do nosso alcance, então partimos para outra issue.
