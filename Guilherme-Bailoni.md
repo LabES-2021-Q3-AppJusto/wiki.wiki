@@ -20,6 +20,8 @@
 
 **Terceiro Ciclo**
 
+* Conversa com o cliente, para validação das funcionalidades implementadas.
+
 * Levantamento do requisitos para funcionalidade de ordenação de restaurantes, restaurantes que estão dentro do raio de entrega, devem aparecer primeiro.
 
 * Mob programming para implementação de funcionalidade de ordenação de restaurantes. Lógica implementada, testes pendentes.
