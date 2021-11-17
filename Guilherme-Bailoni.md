@@ -18,8 +18,8 @@
 
 * Retrospectiva com o grupo https://metroretro.io/board/LBCEOR4RFDNI.
 
-* Levantamento do requisitos para funcionalidade de ordenação de restaurantes, restaurantes que estão dentro do raio de entrega, devem aparecer primeiro.
-
 **Terceiro Ciclo**
+
+* Levantamento do requisitos para funcionalidade de ordenação de restaurantes, restaurantes que estão dentro do raio de entrega, devem aparecer primeiro.
 
 * Mob programming para implementação de funcionalidade de ordenação de restaurantes. Lógica implementada, testes pendentes.
