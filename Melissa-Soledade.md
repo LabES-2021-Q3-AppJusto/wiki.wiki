@@ -16,3 +16,9 @@
 * Acrescentamos dois ícones Lottie em pair programming. Verificaremos com o cliente sobre os outros dois.
 * Retrospectiva: [Link da retro](https://metroretro.io/board/LBCEOR4RFDNI)
 * Adicionamos 5 imagens e deixamos a tarefa em review, pois estamos aguardando resposta do cliente sobre alguns detalhes. Escolheremos novas tarefas para a próxima sprint.
+
+## Ciclo 3
+
+* Reunião quinzenal com o cliente para mostrar principais pontos desenvolvidos e tirar dúvidas sobre as issues. 
+* Issue [#121](https://github.com/appjusto/app/issues/121) em review.
+* Escolha de nova issue para trabalharmos (do app).
