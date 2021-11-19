@@ -14,3 +14,8 @@
 * Resolvemos a issue [#94](https://github.com/appjusto/app/issues/94)
 * Implementamos preenchimento do endereço utilizando CEP.
 * Retrospectiva com o grupo https://metroretro.io/board/LBCEOR4RFDNI.
+
+## Ciclo 3
+* Conversa com o cliente para validar as issues feitas e ver novas para pegar
+* Tentamos realizar testes unitários nas funcionalidades feitas pelo grupo
+* Trabalhamos em ajustar a ordem dos restaurantes mostrados, para que os disponíveis para entrega sejam mostrados primeiro
