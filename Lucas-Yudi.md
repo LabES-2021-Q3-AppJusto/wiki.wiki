@@ -10,3 +10,11 @@
 - Programação em par com o Fernando Kenji
 - A issue não esta bem descritiva, foi nos passado que seria necessário apresentar a bandeira do cartão conforme o usuário digita o numero, e apresentar uma mensagem para cartões não aceitos
 - Finalizada a issue [#79](https://github.com/appjusto/app/issues/79) e feito o PR
+
+# Ciclo 3
+- Conversa com o cliente para mostrar as implementações
+- Programação em par com o Fernando Kenji
+- Começo da configuração de jest para testes
+- Resolvendo problemas da configuração do jest para expo
+- Cliente indicou algumas mudanças no PR da issue [#79](https://github.com/appjusto/app/issues/79)
+- Mudado o PR de acordo com os apontamento do cliente
