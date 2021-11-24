@@ -24,3 +24,4 @@
 * Escolha de nova issue para trabalharmos (do app).
 * Issue nova: [#124](https://github.com/appjusto/app/issues/124)
 * Tiramos dúvidas novamente com o cliente sobre a nova issue e também sobre a [#121](https://github.com/appjusto/app/issues/121), será enviado um pull request para review.
+* PR da issue #121: https://github.com/appjusto/app/pull/131
