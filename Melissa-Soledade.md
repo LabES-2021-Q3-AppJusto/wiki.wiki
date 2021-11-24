@@ -25,3 +25,7 @@
 * Issue nova: [#124](https://github.com/appjusto/app/issues/124)
 * Tiramos dúvidas novamente com o cliente sobre a nova issue e também sobre a [#121](https://github.com/appjusto/app/issues/121), será enviado um pull request para review.
 * PR da issue #121: https://github.com/appjusto/app/pull/131
+
+## Ciclo 4
+
+* Reunião com o cliente, pedimos revisão dos pull requests e alinhamos com ele quais novas tasks estaremos atuando.
