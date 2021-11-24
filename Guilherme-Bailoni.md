@@ -25,3 +25,9 @@
 * Levantamento do requisitos para funcionalidade de ordenação de restaurantes, restaurantes que estão dentro do raio de entrega, devem aparecer primeiro. https://github.com/LabES-2021-Q3-AppJusto/app/tree/feat/openRestaurantsOrder.
 
 * Mob programming para implementação de funcionalidade de ordenação de restaurantes. Lógica implementada, testes pendentes. https://github.com/LabES-2021-Q3-AppJusto/app/tree/feat/openRestaurantsOrder.
+
+* Mob programming, funcionalidade de ordenação de restaurantes implementada. Pendente testes e integração com repositório main.
+
+**Quarto Ciclo**
+
+* Conversa com o cliente, para validação da funcionalidade de ordenação dos restaurantes.
