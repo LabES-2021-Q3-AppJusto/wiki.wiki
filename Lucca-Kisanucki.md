@@ -11,3 +11,7 @@
 * Nosso grupos ficamos com a Issue #127, tivemos problemas para realizar ela, além do acesso ao código do aplicativo precisaríamos do código do back-end que é privado e ainda não foi disponibilizado para a gente;
 * Então, focamos na resolução da Issue #121, onde conseguimos atualizar alguns ícones que estavam previamente sem animação e agora possuem animações;
 * Tivemos uma reunião com o Cliente no dia 27/10 onde foi esclarecido essa parte do acesso ao código back-end, recomendando a gente a realizar outro Issue.
+
+# Ciclo 3
+* Conversa com o cliente a fim de validar as Issues concluídas e também verificar novas para implementação;
+* Abrimos e mostramos o PR para o cliente da Issue de lotties;
