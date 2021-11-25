@@ -16,4 +16,9 @@ Pegamos a issue #121 que trata sobre a adição de ícones animados usado a bibl
 
 5) Reuniões com subgrupos para dar continuidade a resolução das issues. No total aplicamos as animações em 5 telas, utilizando 4 das 5 animações disponibilizadas. Ainda não achamos o local, dentro do aplicativo que contém a animação que falta, porém estamos tentando entrar em contato com o dono do aplicativo para ele nos informar a tela para alterarmos no código. Há uma dificuldade para acessar algumas telas devido que precisam estar com restaurantes disponíveis ou entregadores disponíveis e isso no ambiente de desenvolvimento é dificultado e ainda não conseguimos prosseguir.
 
-6) Conversa com o cliente, para validação das funcionalidades implementadas.
+6) Conversa com o cliente, para validação das funcionalidades implementadas. Na conversa com o Pedro mostramos as telas em que foram feitas as alterações e ele opinou sobre a utilidade das animações em cada uma das telas. 
+Nesta conversa também nos foi apresentado o Figma do AppJusto contendo todas telas do aplicativo, o que nos ajuda, devido que há uma limitação na utilização para acessar determinadas telas devido ao funcionamento do aplicativo por si só. Assim, essas telas ajudarão para identificar onde existem pontos restantes para aplicar as animações e também ajudarão em outras futuras tasks.
+Nesta conversa também nos foi apresentado e concedido acesso ao Firebase que é o local onde estão armazenados os dados do AppJusto, para que a gente possa acessar os arquivos e utiliza na versão de desenvolvimento.
+Nesta conversa também nos foi apresentado o mecanismo de envio de mensagens push pelo expo no sistema android.
+
+7) Conversa com o Pedro para o entendimento em detalhes dos requisitos para a resolução de outras issues que estão disponíveis. O Pedro apresentou outras possíveis issues para que possamos prosseguir no restante dos ciclos. Identificamos 3 possíveis issues e estamos começando a estudar qual será a issue que podemos atacar melhor.
