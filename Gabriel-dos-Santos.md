@@ -22,3 +22,7 @@ Nesta conversa também nos foi apresentado e concedido acesso ao Firebase que é
 Nesta conversa também nos foi apresentado o mecanismo de envio de mensagens push pelo expo no sistema android.
 
 7) Conversa com o Pedro para o entendimento em detalhes dos requisitos para a resolução de outras issues que estão disponíveis. O Pedro apresentou outras possíveis issues para que possamos prosseguir no restante dos ciclos. Identificamos 3 possíveis issues e estamos começando a estudar qual será a issue que podemos atacar melhor.
+
+# Ciclo 4
+
+8) Decisão da tentativa de resolução da issue [#124](https://github.com/appjusto/app/issues/124). Reunião do subgrupo via discord para entender o problema verificando no Figma quais telas tinham o Toast e verificar em qual parte do código é chamado o Toast e como é chamado. Foi feito um estudo e identificado que existe o Toast é disparado via Redux no React utilizando um arquivo Toast.tsx que cria o componente "html". Para a próxima etapa é necessário verificar se há alguma forma de identificar nesse processo que o teclado está aberto e mudar uma propriedade CSS do Toast para que a posição mude.
