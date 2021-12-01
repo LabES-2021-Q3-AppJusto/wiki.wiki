@@ -19,7 +19,7 @@
 * Conversa com o cliente para validar as issues feitas e ver novas para pegar
 * Tentamos realizar testes unitários nas funcionalidades feitas pelo grupo
 * Trabalhamos em ajustar a ordem dos restaurantes mostrados, para que os disponíveis para entrega sejam mostrados primeiro.
-* COnseguimos ajustar a ordem dos restaurantes mostrados.
+* Conseguimos ajustar a ordem dos restaurantes mostrados.
 
 ## Ciclo 4
 * Conversa com o cliente, para validação da funcionalidade de ordenação dos restaurantes.
