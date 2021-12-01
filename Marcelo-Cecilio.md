@@ -18,4 +18,10 @@
 ## Ciclo 3
 * Conversa com o cliente para validar as issues feitas e ver novas para pegar
 * Tentamos realizar testes unitários nas funcionalidades feitas pelo grupo
-* Trabalhamos em ajustar a ordem dos restaurantes mostrados, para que os disponíveis para entrega sejam mostrados primeiro
+* Trabalhamos em ajustar a ordem dos restaurantes mostrados, para que os disponíveis para entrega sejam mostrados primeiro.
+* COnseguimos ajustar a ordem dos restaurantes mostrados.
+
+## Ciclo 4
+* Conversa com o cliente, para validação da funcionalidade de ordenação dos restaurantes.
+* Revisão código Address-Complete e abertura de pull request https://github.com/appjusto/app/pull/134.
+* Revisão código Restaurant Ordering. Pendente abertura de pull request.
