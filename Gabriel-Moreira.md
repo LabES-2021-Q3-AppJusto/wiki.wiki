@@ -15,3 +15,10 @@
 * Conversa com o cliente a fim de validar as Issues concluídas e também verificar novas para implementação;
 * Tentamos realizar testes unitários nas funcionalidades feitas pelo grupo;
 * Trabalhamos para ordenar restaurantes mostrados, de forma que os disponíveis para entrega sejam mostrados antes dos indisponíveis;
+
+### Quarto Ciclo
+* Conversa com o cliente a fim de validar a funcionalidade de ordenação dos restaurantes;
+* Revisão do código Address-Complete e também abertura de pull request https://github.com/appjusto/app/pull/134;
+* Revisão do código Restaurant Ordering. Pendente abertura de pull request.
+
+
