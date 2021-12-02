@@ -34,4 +34,4 @@
 
 * Revisão código Address-Complete e abertura de pull request https://github.com/appjusto/app/pull/134.
 
-* Revisão código Restaurant Ordering. Pendente abertura de pull request.
+* Revisão código Restaurant Ordering e abertura de pull request. https://github.com/appjusto/app/pull/135.
