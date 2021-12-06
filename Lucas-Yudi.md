@@ -15,6 +15,9 @@
 - Conversa com o cliente para mostrar as implementações
 - Programação em par com o Fernando Kenji
 - Começo da configuração de jest para testes
+- Resolução de erros do jest com o expo
+- Solução para testar o que foi desenvolvido no ciclo 2
+- Abertura do PR
 
 # Ciclo 4
 - Conversa com o cliente para definições finais
