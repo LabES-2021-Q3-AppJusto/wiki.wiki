@@ -20,6 +20,6 @@
 - Conversa com o cliente para definições finais
 - Programação em par com o Fernando Kenji
 - Começo da issue [#20](https://github.com/appjusto/app/issues/20)
-- Desenvolvimento da logica
+- Desenvolvimento da lógica
 - Desenvolvimento da UI
 - PR da solução
