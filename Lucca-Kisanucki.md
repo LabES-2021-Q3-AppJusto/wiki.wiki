@@ -15,3 +15,6 @@
 # Ciclo 3
 * Conversa com o cliente a fim de validar as Issues concluídas e também verificar novas para implementação;
 * Abrimos e mostramos o PR para o cliente da Issue de lotties;
+
+# Ciclo 4
+* Reunião com o cliente pedindo a revisão dos PR e decisão das próximas tasks;
