@@ -36,4 +36,4 @@
 
 * Revisão código Restaurant Ordering e abertura de pull request. https://github.com/appjusto/app/pull/135.
 
-* Implantação de testes para Restaurant Ordering.
+* Criação de testes para Restaurant Ordering, utilizando o jest-expo.
