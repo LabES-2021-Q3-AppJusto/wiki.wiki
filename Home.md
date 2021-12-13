@@ -49,4 +49,6 @@ Segunda-feira | Quarta-feira | Quinta-feira
 * Correções no PR da issue de cartão de crédito [#79](https://github.com/appjusto/app/issues/79)
 
 ## Ciclo 4
+* Finalização de branch de teste do toast: [Branch-Teste](https://github.com/LabES-2021-Q3-AppJusto/app/tree/feat/toast-above-keyboard)
+* Finalização da issue de alerta de distância [#20](https://github.com/appjusto/app/issues/20)
 
