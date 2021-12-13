@@ -18,3 +18,8 @@
 - Resolução de problemas da configuração do jest para expo
 - Erros com a implementação de testes em componentes de interface
 
+### Ciclo 4
+- Conversa com o cliente para definições finais
+- Pair programming com Lucas 
+- Resolução da [issue 20](https://github.com/appjusto/app/issues/20)
+- Abertura do PR
