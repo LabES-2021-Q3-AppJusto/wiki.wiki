@@ -50,5 +50,5 @@ Segunda-feira | Quarta-feira | Quinta-feira
 
 ## Ciclo 4
 * Finalização de branch de teste do toast: [Branch-Teste](https://github.com/LabES-2021-Q3-AppJusto/app/tree/feat/toast-above-keyboard)
-* Finalização da issue de alerta de distância [#20](https://github.com/appjusto/app/issues/20)
+* Finalização da issue de alerta de distância [#20](https://github.com/appjusto/app/issues/20) -> [PR](https://github.com/appjusto/app/pull/137)
 
