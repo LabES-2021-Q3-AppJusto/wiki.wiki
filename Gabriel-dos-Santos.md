@@ -27,7 +27,7 @@ Nesta conversa também nos foi apresentado o mecanismo de envio de mensagens pus
 
 8) Decisão da tentativa de resolução da issue [#124](https://github.com/appjusto/app/issues/124). Reunião do subgrupo via discord para entender o problema verificando no Figma quais telas tinham o Toast e verificar em qual parte do código é chamado o Toast e como é chamado. Foi feito um estudo e identificado que o Toast é disparado via Redux no React utilizando um arquivo Toast.tsx que cria o componente "html". Para a próxima etapa é necessário verificar se há alguma forma de identificar nesse processo que o teclado está aberto e mudar uma propriedade CSS do Toast para que a posição mude.
 
-9) Criação de uma nova branch e desenvolvimento do código para alterar a posição do toast caso o teclado esteja aberto no momento. 
+9) Criação de uma nova branch (feat/toast-above-keyboard) e desenvolvimento do código para alterar a posição do toast caso o teclado esteja aberto no momento. 
 Para o desenvolvimento foi estudado como é possível verificar que o teclado está aberto, através de um listener no React. Após esse estudo foi implementado o código, que está numa classe chamada "KeyboardListener", que adiciona o listener, com uma variável servindo de Flag para orientar o toast. 
 Na interface do ToastState foi adicionado uma nova propriedade booleana "keyboardIsOpen" para orientar a posição do toast, que está setada como "false" a princípio.
 Para que a posição do toast seja alterada é preciso importar a variável flag e a classe comentadas anteriormente, após isso é necessário adicionar o componente ao código e utilizar a variável como condicional para alterar a propriedade que vai nos argumentos da função showToast que é disparada por um Dispatch.
