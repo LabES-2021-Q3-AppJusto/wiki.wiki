@@ -44,6 +44,9 @@ Segunda-feira | Quarta-feira | Quinta-feira
 * Fizemos retrospectiva da sprint: https://metroretro.io/board/LBCEOR4RFDNI
 
 ## Ciclo 3
+* Início da issue "show toast" [#124](https://github.com/appjusto/app/issues/124) -> [Branch-Teste](https://github.com/LabES-2021-Q3-AppJusto/app/tree/feat/toast-above-keyboard)
+* Início da issue de ordenação de restaurantes [#135](https://github.com/appjusto/app/pull/135) -> [PR](https://github.com/appjusto/app/pull/135)
+* Correções no PR da issue de cartão de crédito [#79](https://github.com/appjusto/app/issues/79)
 
 ## Ciclo 4
 
