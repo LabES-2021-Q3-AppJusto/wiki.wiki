@@ -24,4 +24,6 @@
 ## Ciclo 4
 * Conversa com o cliente, para validação da funcionalidade de ordenação dos restaurantes.
 * Revisão código Address-Complete e abertura de pull request https://github.com/appjusto/app/pull/134.
-* Revisão código Restaurant Ordering. Pendente abertura de pull request.
+* Revisão código Restaurant Ordering.
+* Criação do pull request de Restaurant Ordering.
+* Criação de testes para Restaurant Ordering.
