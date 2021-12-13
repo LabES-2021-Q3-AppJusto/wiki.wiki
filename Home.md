@@ -38,8 +38,8 @@ Segunda-feira | Quarta-feira | Quinta-feira
 * Mob programming para a issue [#121](https://github.com/appjusto/app/issues/121)
 
 ## Ciclo 2
-* Finalização da issue de animações [#121](https://github.com/appjusto/app/issues/121), PR: 
-* Finalização da issue do endereço [#94](https://github.com/appjusto/app/issues/94) e busca do CEP
+* Finalização da issue de animações [#121](https://github.com/appjusto/app/issues/121), PR: https://github.com/appjusto/app/pull/131
+* Finalização da issue do endereço [#94](https://github.com/appjusto/app/issues/94) e busca do CEP, PR: https://github.com/appjusto/app/pull/129https://github.com/appjusto/app/pull/134
 * Início da issue de validação do cartão de crédito [#79](https://github.com/appjusto/app/issues/79) PR: https://github.com/appjusto/app/pull/129
 * Fizemos retrospectiva da sprint: https://metroretro.io/board/LBCEOR4RFDNI
 
