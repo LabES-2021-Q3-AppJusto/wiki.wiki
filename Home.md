@@ -28,3 +28,22 @@ Segunda-feira | Quarta-feira | Quinta-feira
 6. Lucca Kisanucki: Terça-feira - 17h ~ 18h e Sexta-feira- 17h ~ 18h
 7. Marcelo Cecilio: Quarta-feira - 14h ~ 16h e Sexta-Feira - 14h ~ 16h
 8. Melissa Soledade: Quarta-feira - 21h ~ 23h e Quinta-feira - 19h ~ 21h
+
+# Resultados
+
+## Ciclo 1
+* Configurações de ambiente iniciais 
+* Conversas iniciais com o cliente / quinzenais
+* Escolha das issues
+* Mob programming para a issue [#121](https://github.com/appjusto/app/issues/121)
+
+## Ciclo 2
+* Finalização da issue de animações [#121](https://github.com/appjusto/app/issues/121), PR: 
+* Finalização da issue do endereço [#94](https://github.com/appjusto/app/issues/94) e busca do CEP
+* Início da issue de validação do cartão de crédito [#79](https://github.com/appjusto/app/issues/79) PR: https://github.com/appjusto/app/pull/129
+* Fizemos retrospectiva da sprint: https://metroretro.io/board/LBCEOR4RFDNI
+
+## Ciclo 3
+
+## Ciclo 4
+
