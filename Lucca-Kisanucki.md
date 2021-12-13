@@ -18,3 +18,4 @@
 
 # Ciclo 4
 * Reunião com o cliente pedindo a revisão dos PR e decisão das próximas tasks;
+* Trabalhando na Issue #124;
