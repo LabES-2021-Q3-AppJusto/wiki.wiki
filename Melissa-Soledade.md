@@ -31,3 +31,4 @@
 * Reunião com o cliente, pedimos revisão dos pull requests e alinhamos com ele quais novas tasks estaremos atuando.
 * Issue [#124](https://github.com/appjusto/app/issues/124)
 * Tentativa de fazer com que toast só apareça quando o teclado não está ativo.
+* PR do show toast: https://github.com/appjusto/app/pull/138
