@@ -55,3 +55,5 @@ Segunda-feira | Quarta-feira | Quinta-feira
 * Adicionamos testes usando jest. 
 * Adicionamos testes para a issue de ordenação de restaurantes [#135](https://github.com/appjusto/app/pull/135) -> [Branch Restaurant Ordering](https://github.com/LabES-2021-Q3-AppJusto/app/tree/test/restaurantsOrdering)
 
+## Ajustes pós reunião final:
+* Criação do PR para issue [#124](https://github.com/appjusto/app/issues/124): https://github.com/appjusto/app/pull/138
