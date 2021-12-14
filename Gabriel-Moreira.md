@@ -20,6 +20,7 @@
 * Conversa com o cliente a fim de validar a funcionalidade de ordenação dos restaurantes;
 * Revisão do código Address-Complete e também abertura de pull request https://github.com/appjusto/app/pull/134;
 * Revisão do código Restaurant Ordering. Pendente abertura de pull request;
-* Criação de testes para Restaurant Ordering, utilizando o jest-expo.
+* Criação de testes para Restaurant Ordering, utilizando o jest-expo;
+* Criação do pull request de Restaurant Ordering.
 
 
